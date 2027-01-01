@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Kachumber salade
+title: Kachumber salade
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Prei, Kerrie en Wortel Soep
+title: Prei, Kerrie en Wortel Soep
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

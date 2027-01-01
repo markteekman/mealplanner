@@ -2,6 +2,8 @@
 import SiteHead from '../components/SiteHead.astro'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
+import VegetarianLabel from '../components/VegetarianLabel.astro'
+import KeepScreenOn from '../components/KeepScreenOn.astro'
 
 function comparePaths (path) {
   return Astro.url.pathname.includes(path)
@@ -43,7 +45,13 @@ const { frontmatter } = Astro.props
       <a id="back-to-overview" href={getCurrentPath()}>
         	&larr; Terug naar overzicht
       </a>
-      <h1>{frontmatter.title}</h1>
+      <div>
+        <h1>{frontmatter.title}</h1>
+        <div class="recipe-tools">
+          {frontmatter.vegetarian === true && <VegetarianLabel />}
+          <KeepScreenOn />
+        </div>
+      </div>
       <slot />
     </main>
     <Footer />
@@ -51,6 +59,14 @@ const { frontmatter } = Astro.props
 </html>
 
 <style is:global>
+  .recipe-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-top: 0.75rem;
+  }
+
   .recipe h1 {
     hyphens: auto;
   }

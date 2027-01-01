@@ -1,4 +1,5 @@
 ---
+import { categories } from '../data/categories'
 import Layout from '../layouts/Layout.astro'
 import RecipeCard from '../components/RecipeCard.astro'
 
@@ -6,11 +7,11 @@ const allLunches = Object.values(import.meta.glob('./lunch/*.md', { eager: true 
 ---
 
 <Layout title="Lunch">
-  <h1>🥪 Lunch</h1>
-  <p class="size-20">Wraps, brood, shakes, diverse mogelijkheden en gevarieerd eten.</p>
+  <h1>{categories.lunch.title}</h1>
+  <p class="size-20">{categories.lunch.description}</p>
   <ul class="recipes">
     {allLunches.map((lunch) => (
-      <RecipeCard href={lunch.url}>
+      <RecipeCard href={lunch.url} vegetarian={lunch.frontmatter.vegetarian}>
         {lunch.frontmatter.title}
       </RecipeCard>
     ))}

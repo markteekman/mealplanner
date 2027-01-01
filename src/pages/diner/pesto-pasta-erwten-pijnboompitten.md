@@ -1,10 +1,9 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Pesto Pasta met Erwten, Zongedroogde tomaten en Pijnboompitten
+title: Pesto Pasta met Erwten, Zongedroogde tomaten en Pijnboompitten
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
-
-Ⓥ
 
 ## Ingrediënten
 

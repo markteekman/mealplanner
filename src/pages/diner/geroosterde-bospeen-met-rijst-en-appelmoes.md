@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Geroosterde Bospeen met Friet en Crunchy Tofu
+title: Geroosterde Bospeen met Friet en Crunchy Tofu
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

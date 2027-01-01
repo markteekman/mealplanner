@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Wortelbrood met Walnoten en Pompoenpitten
+title: Wortelbrood met Walnoten en Pompoenpitten
+vegetarian: true
 ---
 R﻿ecept voor 10 plakken
 

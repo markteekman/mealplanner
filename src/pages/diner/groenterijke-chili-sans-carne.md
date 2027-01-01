@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Chili Sin Carne
+title: Chili Sin Carne
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Gevulde Puntpaprika met Couscous, Rozijnen en Courgette
+title: Gevulde Puntpaprika met Couscous, Rozijnen en Courgette
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

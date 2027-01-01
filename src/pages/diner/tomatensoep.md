@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Tomatensoep
+title: Tomatensoep
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

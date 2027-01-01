@@ -1,0 +1,141 @@
+<div class="screen-control" hidden>
+  <button type="button" aria-pressed="false" aria-describedby="screen-status">
+    Scherm aan laten
+    <span class="switch" aria-hidden="true"></span>
+  </button>
+  <p id="screen-status" role="status"></p>
+</div>
+
+<script>
+  const control = document.querySelector<HTMLElement>('.screen-control')!
+  const button = control.querySelector('button')!
+  const status = control.querySelector('p')!
+
+  if (typeof navigator.wakeLock?.request === 'function') {
+    control.hidden = false
+    let lock: WakeLockSentinel | null = null
+    let requested = false
+    let pending = false
+
+    // Keep the user's choice while the tab is hidden, but only show an
+    // active switch when the browser has actually granted the lock.
+    async function syncScreen() {
+      if (!requested || document.hidden) {
+        const previous = lock
+        lock = null
+        button.setAttribute('aria-pressed', 'false')
+        await previous?.release()
+        return
+      }
+
+      if (lock || pending) return
+      pending = true
+      button.setAttribute('aria-disabled', 'true')
+      status.textContent = ''
+      try {
+        const granted = await navigator.wakeLock.request('screen')
+        if (!requested || document.hidden) {
+          await granted.release()
+          return
+        }
+
+        lock = granted
+        button.setAttribute('aria-pressed', 'true')
+        granted.addEventListener('release', () => {
+          if (lock !== granted) return
+          lock = null
+          button.setAttribute('aria-pressed', 'false')
+          if (!document.hidden) {
+            requested = false
+            status.textContent = 'Je scherm kan weer vanzelf uitgaan. Zet de knop opnieuw aan als je verder kookt.'
+          }
+        }, { once: true })
+      } catch {
+        if (requested && !document.hidden) {
+          requested = false
+          status.textContent = 'Je scherm kan vanzelf uitgaan. Controleer de batterijbesparing en probeer het opnieuw.'
+        }
+      } finally {
+        pending = false
+        button.removeAttribute('aria-disabled')
+      }
+    }
+
+    button.addEventListener('click', () => {
+      if (pending) return
+      requested = !requested
+      syncScreen()
+    })
+    document.addEventListener('visibilitychange', syncScreen)
+    window.addEventListener('pagehide', () => {
+      requested = false
+      syncScreen()
+    })
+  }
+</script>
+
+<style>
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid currentColor;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+    color: rgb(var(--accent));
+    background: rgba(var(--accent), 0.08);
+  }
+
+  button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  button[aria-disabled] {
+    cursor: progress;
+  }
+
+  .switch {
+    display: flex;
+    flex-shrink: 0;
+    width: 2.25rem;
+    padding: 0.125rem;
+    border: 2px solid currentColor;
+    border-radius: 1rem;
+  }
+
+  .switch::before {
+    content: '';
+    width: 0.875rem;
+    height: 0.875rem;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  [aria-pressed="true"] .switch {
+    justify-content: flex-end;
+    background: currentColor;
+  }
+
+  [aria-pressed="true"] .switch::before {
+    background: var(--background);
+  }
+
+  @media (forced-colors: active) {
+    .switch::before {
+      background: ButtonText !important;
+    }
+  }
+
+  p:not(:empty) {
+    margin-top: 0.5rem;
+    max-width: 46ch;
+    font-size: 0.875rem;
+  }
+</style>

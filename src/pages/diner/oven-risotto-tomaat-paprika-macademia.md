@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Ovenrisotto met Tomaat, Paprika en Macadamia
+title: Ovenrisotto met Tomaat, Paprika en Macadamia
+vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Bloemkoolovenschotel met Paprika, Appel en Kerrie
+title: Bloemkoolovenschotel met Paprika, Appel en Kerrie
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

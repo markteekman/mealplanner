@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Massaman Curry met Tofu en Aardappel
+title: Massaman Curry met Tofu en Aardappel
+vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

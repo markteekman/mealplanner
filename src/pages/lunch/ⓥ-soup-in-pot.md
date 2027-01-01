@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Soup Pots
+title: Soup Pots
+vegetarian: true
 ---
 
 R﻿ecept voor 6 soup pots

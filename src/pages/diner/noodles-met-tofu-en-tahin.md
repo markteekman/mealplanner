@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Thaise Noedelsalade met Mango
+title: Thaise Noedelsalade met Mango
+vegetarian: true
 ---
 D﻿e salade in zowel koud als lauwwarm lekker. Serveer er eventueel wat gebakken tempeh of tofu bij. 
 

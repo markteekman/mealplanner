@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Kikkererwt Schijfjes
+title: Kikkererwt Schijfjes
+vegetarian: true
 ---
 R﻿ecept voor 8 schijfjes
 

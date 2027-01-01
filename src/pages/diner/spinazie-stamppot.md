@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Spinazie Stamppot met Tofu
+title: Spinazie Stamppot met Tofu
+vegetarian: true
 ---
 
 

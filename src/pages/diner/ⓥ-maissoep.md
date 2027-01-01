@@ -1,14 +1,13 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Maissoep
+title: Maissoep
+vegetarian: true
 ---
 
 
 Recept voor 4 personen
 
 min actief koken + min oventijd
-
-Ⓥ
 
 ## Ingrediënten
 

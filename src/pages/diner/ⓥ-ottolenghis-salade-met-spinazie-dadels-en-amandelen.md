@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Ottolenghi's Salade met Spinazie, Dadels en Amandelen
+title: Ottolenghi's Salade met Spinazie, Dadels en Amandelen
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

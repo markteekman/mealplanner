@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Jeera Rijst
+title: Jeera Rijst
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

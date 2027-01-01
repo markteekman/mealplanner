@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Gepofte Zoete Aardappel met Pestorijst en Kikkererwten
+title: Gepofte Zoete Aardappel met Pestorijst en Kikkererwten
+vegetarian: true
 ---
 
 

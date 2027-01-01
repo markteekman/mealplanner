@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Gado Gado met Tempeh, Sperziebonen en Rijst
+title: Gado Gado met Tempeh, Sperziebonen en Rijst
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

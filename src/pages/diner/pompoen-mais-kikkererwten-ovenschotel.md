@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Pompoen, Mais en Kikkererwten Ovenschotel
+title: Pompoen, Mais en Kikkererwten Ovenschotel
+vegetarian: true
 ---
 R﻿ecept voor 6 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Gember Tofu met Broccoli en Rijst
+title: Gember Tofu met Broccoli en Rijst
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

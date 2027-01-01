@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Spring Rolls met Pindasaus
+title: Spring Rolls met Pindasaus
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

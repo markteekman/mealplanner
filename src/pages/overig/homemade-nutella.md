@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Chocolade Hazelnootpasta
+title: Chocolade Hazelnootpasta
+vegetarian: true
 ---
 R﻿ecept voor 1 pot
 

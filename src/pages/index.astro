@@ -1,4 +1,5 @@
 ---
+import { categories } from '../data/categories'
 import Layout from '../layouts/Layout.astro'
 import MagicText from '../components/MagicText.astro'
 import CategoryCard from '../components/CategoryCard.astro'
@@ -10,40 +11,9 @@ import CategoryCard from '../components/CategoryCard.astro'
     De MealPlanner app is bedacht op <strong>makkelijke</strong> en <strong>gezonde</strong> gerechten. Opgedeeld in verschillende categorieen kun je met deze mealplanner een gehele weekplanning samenstellen en je boodschappen er op afstemmen.
   </p>
   <ul role="list" class="link-card-grid">
-    <CategoryCard
-      href="/diner"
-      title="🍽️ Diner"
-      body="Seizoensgebonden en vegetarische maaltijden, divers en lekker."
-    />
-    <CategoryCard
-      href="/bijgerecht"
-      title="🥗 Bijgerecht"
-      body="Aanvullend op de maaltijd of als opzichzelfstaand."
-    />    <CategoryCard
-      href="/lunch"
-      title="🥪 Lunch"
-      body="Wraps, brood, shakes, diverse mogelijkheden en gevarieerd eten."
-    />
-    <CategoryCard
-      href="/ontbijt"
-      title="🥞 Ontbijt"
-      body="Pannekoeken, overnight oats, wafels, start je dag goed en gezond!"
-    />
-    <CategoryCard
-      href="/snack"
-      title="🍪 Snack"
-      body="Wie zegt dat snacken niet gezond en lekker kan zijn? Let's go!"
-    />
-    <CategoryCard
-      href="/zoetig"
-      title="🍰 Zoetig"
-      body="Taartjes, cakes, cupcakes, en andere zoetigheden."
-    />
-    <CategoryCard
-      href="/overig"
-      title="🍨 Overig"
-      body="Dressings, desserts, drankjes, kuidenmixjes, en al het andere."
-    />
+    {Object.entries(categories).map(([slug, category]) => (
+      <CategoryCard href={`/${slug}`} title={category.title} body={category.description} />
+    ))}
   </ul>
 </Layout>
 

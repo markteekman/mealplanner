@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Oven Pompoenrisotto Amandelen
+title: Oven Pompoenrisotto Amandelen
+vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Soep van Zoete Aardappel en Wortel
+title: Soep van Zoete Aardappel en Wortel
+vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

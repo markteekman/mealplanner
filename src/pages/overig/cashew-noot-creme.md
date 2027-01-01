@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Cashewnoot Room
+title: Cashewnoot Room
+vegetarian: true
 ---
 
 

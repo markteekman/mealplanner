@@ -1,0 +1,48 @@
+---
+import { Icon } from 'astro-icon/components'
+
+interface Props {
+  compact?: boolean
+}
+
+const { compact = false } = Astro.props
+---
+
+<span class:list={['vegetarian', { compact }]}>
+  <Icon name="ion:leaf" aria-hidden="true" />
+  <span class:list={{ 'sr-only': compact }}>Vegetarisch</span>
+</span>
+
+<style>
+  .vegetarian {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--success-800);
+  }
+
+  :global(.darkmode) .vegetarian {
+    color: var(--success-300);
+  }
+
+  .compact {
+    --leaf-tint: var(--success-100);
+    --leaf-edge: var(--success-200);
+    flex: 0 0 4rem;
+    align-self: stretch;
+    justify-content: center;
+    padding-inline-start: 1rem;
+    border-start-end-radius: inherit;
+    border-end-end-radius: inherit;
+    background: linear-gradient(112deg, transparent 28%, var(--leaf-tint) 38%, var(--leaf-edge));
+    font-size: 1.5rem;
+  }
+
+  :global(.darkmode) .compact {
+    --leaf-tint: color-mix(in srgb, var(--success-800) 28%, var(--surface));
+    --leaf-edge: var(--success-900);
+  }
+</style>

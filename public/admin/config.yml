@@ -24,6 +24,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'bijgerecht'
     label: 'Bijgerecht'
@@ -37,6 +38,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'lunch'
     label: 'Lunch'
@@ -50,6 +52,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'ontbijt'
     label: 'Ontbijt'
@@ -63,6 +66,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'snack'
     label: 'Snack'
@@ -76,6 +80,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'overig'
     label: 'Overig'
@@ -89,6 +94,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'zoetig'
     label: 'Zoetig'
@@ -102,6 +108,7 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - name: 'voorbeeld'
     label: 'Voorbeeld'
@@ -115,4 +122,5 @@ collections:
           default: '../../layouts/Recipe.astro',
         }
       - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Vegetarisch', name: 'vegetarian', widget: 'boolean', default: false, required: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Courgetti Spaghetti met Avocado Pesto
+title: Courgetti Spaghetti met Avocado Pesto
+vegetarian: true
 ---
 
 

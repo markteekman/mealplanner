@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Wortel Banaan Cake met Kaneel
+title: Wortel Banaan Cake met Kaneel
+vegetarian: true
 ---
 
 

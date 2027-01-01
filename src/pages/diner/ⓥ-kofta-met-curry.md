@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Kofta met curry
+title: Kofta met curry
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

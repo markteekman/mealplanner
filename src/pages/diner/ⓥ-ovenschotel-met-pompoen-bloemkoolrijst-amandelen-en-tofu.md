@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Ovenschotel met Pompoen, Bloemkoolrijst, Amandelen en Tofu
+title: Ovenschotel met Pompoen, Bloemkoolrijst, Amandelen en Tofu
+vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

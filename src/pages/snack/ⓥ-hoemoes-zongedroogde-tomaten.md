@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Hoemoes Zongedroogde tomaten
+title: Hoemoes Zongedroogde tomaten
+vegetarian: true
 ---
 
 

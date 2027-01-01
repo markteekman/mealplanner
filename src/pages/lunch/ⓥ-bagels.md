@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Bagels
+title: Bagels
+vegetarian: true
 ---
 
 

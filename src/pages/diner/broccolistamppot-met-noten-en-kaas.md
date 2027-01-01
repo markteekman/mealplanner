@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Broccolistamppot met Gehakte Noten
+title: Broccolistamppot met Gehakte Noten
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

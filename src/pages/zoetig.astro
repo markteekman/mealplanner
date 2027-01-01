@@ -1,4 +1,5 @@
 ---
+import { categories } from '../data/categories'
 import Layout from '../layouts/Layout.astro'
 import RecipeCard from '../components/RecipeCard.astro'
 
@@ -6,13 +7,13 @@ const allSweets = Object.values(import.meta.glob('./zoetig/*.md', { eager: true 
 ---
 
 <Layout title="Zoetig">
-  <h1>🍰 Zoetig</h1>
-  <p class="size-20">Taarten, koekjes, desserts en andere zoetigheden om je dag mee af te sluiten!</p>
+  <h1>{categories.zoetig.title}</h1>
+  <p class="size-20">{categories.zoetig.description}</p>
   <ul class="recipes">
     {allSweets.filter((sweet) => sweet.url).map((sweet) => (
-      <RecipeCard href={sweet.url!}>
+      <RecipeCard href={sweet.url!} vegetarian={sweet.frontmatter.vegetarian}>
         {sweet.frontmatter.title}
       </RecipeCard>
     ))}
   </ul>
-</Layout> 
+</Layout>

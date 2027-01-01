@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Volkoren Blauwe Bessen Wafels
+title: Volkoren Blauwe Bessen Wafels
+vegetarian: true
 ---
 
 

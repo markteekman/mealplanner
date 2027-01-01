@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Cassave frietjes
+title: Cassave frietjes
+vegetarian: true
 ---
 ## Ingrediënten
 

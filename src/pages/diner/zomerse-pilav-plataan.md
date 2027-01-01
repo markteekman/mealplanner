@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Zomerse Pilav
+title: Zomerse Pilav
+vegetarian: true
 ---
 
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Cashewcurry met Spliterwten en Gekookte Aardappel
+title: Cashewcurry met Spliterwten en Gekookte Aardappel
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: "Ⓥ Hoemoes "
+title: "Hoemoes"
+vegetarian: true
 ---
 
 

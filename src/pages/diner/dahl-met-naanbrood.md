@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Dahl met Naanbrood
+title: Dahl met Naanbrood
+vegetarian: true
 ---
 R﻿ecept voor 2 personen
 

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Thaise Pompoensoep
+title: Thaise Pompoensoep
+vegetarian: true
 ---
 
 

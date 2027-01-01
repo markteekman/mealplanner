@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
-title: Ⓥ Wortelsoep Gember Kerrie
+title: Wortelsoep Gember Kerrie
+vegetarian: true
 ---
 
 
