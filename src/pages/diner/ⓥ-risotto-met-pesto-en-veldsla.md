@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Risotto met Pesto en Veldsla
-vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

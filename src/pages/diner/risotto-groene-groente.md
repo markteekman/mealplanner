@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Groene Risotto, Courgette, Erwten, Asperges
-vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

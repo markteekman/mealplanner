@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Notenrepen met Quinoa en Chocolade
-vegetarian: true
 ---
 R﻿ecept voor 12 repen
 

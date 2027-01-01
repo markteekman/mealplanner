@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Soep van Pinda met Tomtom
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 3 personen
 

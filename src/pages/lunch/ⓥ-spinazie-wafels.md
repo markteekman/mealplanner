@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Spinazie Wafels
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 8 wafels
 

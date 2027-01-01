@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Tofu Nuggets
-vegetarian: true
+vegan: true
 ---
 Deze nuggets zijn lekker krokant en kruidig en lijken op gebakken stukjes kip.
 

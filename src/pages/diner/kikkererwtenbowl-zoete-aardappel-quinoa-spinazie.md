@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Kikkererwtenbowl Zoete Aardappel Quinoa Spinazie
-vegetarian: true
+vegan: true
 ---
 
 

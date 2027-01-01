@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Voorbeeld
-vegetarian: false
+vegan: false
 ---
 
 Recept voor

@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Granola Mix
-vegetarian: true
 ---
 5 min actief koken + 25 min oventijd
 

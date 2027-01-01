@@ -2,7 +2,7 @@
 import SiteHead from '../components/SiteHead.astro'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
-import VegetarianLabel from '../components/VegetarianLabel.astro'
+import VeganLabel from '../components/VeganLabel.astro'
 import KeepScreenOn from '../components/KeepScreenOn.astro'
 
 function comparePaths (path) {
@@ -48,7 +48,7 @@ const { frontmatter } = Astro.props
       <div>
         <h1>{frontmatter.title}</h1>
         <div class="recipe-tools">
-          {frontmatter.vegetarian === true && <VegetarianLabel />}
+          {frontmatter.vegan === true && <VeganLabel />}
           <KeepScreenOn />
         </div>
       </div>

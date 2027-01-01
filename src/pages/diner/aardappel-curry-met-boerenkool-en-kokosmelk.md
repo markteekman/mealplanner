@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Curry met aardappel, boerenkool en kokosmelk
-vegetarian: true
+vegan: true
 ---
 
 

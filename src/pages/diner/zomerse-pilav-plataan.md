@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Zomerse Pilav
-vegetarian: true
+vegan: true
 ---
 
 

@@ -1,12 +1,12 @@
 ---
-import VegetarianLabel from './VegetarianLabel.astro'
+import VeganLabel from './VeganLabel.astro'
 
 export interface Props {
   href: string
-  vegetarian?: boolean
+  vegan?: boolean
 }
 
-const { href, vegetarian } = Astro.props
+const { href, vegan } = Astro.props
 ---
 
 <li class="recipe-card">
@@ -14,7 +14,7 @@ const { href, vegetarian } = Astro.props
 		<h2>
       <slot />
 		</h2>
-    {vegetarian === true && <VegetarianLabel compact />}
+    {vegan === true && <VeganLabel compact />}
 	</a>
 </li>
 

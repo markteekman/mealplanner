@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Pesto Pasta met Erwten, Zongedroogde tomaten en Pijnboompitten
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 3 personen
 

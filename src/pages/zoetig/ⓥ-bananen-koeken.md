@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Bananen Koeken
-vegetarian: true
+vegan: true
 ---
 ## Ingrediënten
 

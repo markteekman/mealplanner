@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Bananen Brood
-vegetarian: true
+vegan: true
 ---
 
 

@@ -8,13 +8,13 @@ interface Props {
 const { compact = false } = Astro.props
 ---
 
-<span class:list={['vegetarian', { compact }]}>
+<span class:list={['vegan', { compact }]}>
   <Icon name="ion:leaf" aria-hidden="true" />
-  <span class:list={{ 'sr-only': compact }}>Vegetarisch</span>
+  <span class:list={{ 'sr-only': compact }}>Vegan</span>
 </span>
 
 <style>
-  .vegetarian {
+  .vegan {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
@@ -24,7 +24,7 @@ const { compact = false } = Astro.props
     color: var(--success-800);
   }
 
-  :global(.darkmode) .vegetarian {
+  :global(.darkmode) .vegan {
     color: var(--success-300);
   }
 

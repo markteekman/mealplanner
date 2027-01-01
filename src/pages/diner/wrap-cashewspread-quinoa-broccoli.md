@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Wrap met Cashewspread, Quinoa en Broccoli
-vegetarian: true
+vegan: true
 ---
 
 

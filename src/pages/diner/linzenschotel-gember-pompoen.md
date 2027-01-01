@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Rode Linzenschotel Gember Pompoen
-vegetarian: true
+vegan: true
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Rode Linzensoep
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 
 

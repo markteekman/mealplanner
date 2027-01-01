@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Mexicaanse Eenpansgerecht met Quinoa en Mais
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 2 personen
 

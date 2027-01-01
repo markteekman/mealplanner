@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Mango Salade Rucola Quinoa
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 2-3 personen
 

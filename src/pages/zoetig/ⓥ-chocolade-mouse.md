@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Chocolade mouse
-vegetarian: true
 ---
 
 Voor ongeveer 6 personen.

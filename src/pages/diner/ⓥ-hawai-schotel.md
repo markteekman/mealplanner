@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Hawai Schotel
-vegetarian: true
 ---
 R﻿ecept voor 3-4 porties
 

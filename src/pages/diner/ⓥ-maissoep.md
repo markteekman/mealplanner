@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Maissoep
-vegetarian: true
 ---
 
 

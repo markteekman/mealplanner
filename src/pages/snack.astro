@@ -11,7 +11,7 @@ const allSnacks = Object.values(import.meta.glob('./snack/*.md', { eager: true }
   <p class="size-20">{categories.snack.description}</p>
   <ul class="recipes">
     {allSnacks.map((snack) => (
-      <RecipeCard href={snack.url} vegetarian={snack.frontmatter.vegetarian}>
+      <RecipeCard href={snack.url} vegan={snack.frontmatter.vegan}>
         {snack.frontmatter.title}
       </RecipeCard>
     ))}

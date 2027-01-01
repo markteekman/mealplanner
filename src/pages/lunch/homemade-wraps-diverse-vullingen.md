@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Volkoren Wraps
-vegetarian: true
 ---
 ![](/images/uploads/volkoren-wraps.jpg)
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Verse Pesto Recept
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 4 porties
 

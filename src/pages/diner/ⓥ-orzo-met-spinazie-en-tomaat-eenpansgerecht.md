@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: "Orzo met Spinazie en Tomaat eenpansgerecht"
-vegetarian: true
 ---
 Recept voor 5 personen
 

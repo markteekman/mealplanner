@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Kersencrumble
-vegetarian: true
+vegan: true
 ---
  R﻿ecept voor 12 stukken
 

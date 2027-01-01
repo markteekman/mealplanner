@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Laura's Curry met Naanbrood
-vegetarian: true
 ---
 
 

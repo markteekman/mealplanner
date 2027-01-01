@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Chocolade Taart, Moist
-vegetarian: true
 ---
 Deze taart is het lekkerst de volgende dag.
 

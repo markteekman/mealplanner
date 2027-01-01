@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Nasi met Bloemkoolrijst en Pinda Tofu
-vegetarian: true
 ---
 R﻿ecept voor 3 personen
 

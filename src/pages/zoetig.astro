@@ -11,7 +11,7 @@ const allSweets = Object.values(import.meta.glob('./zoetig/*.md', { eager: true 
   <p class="size-20">{categories.zoetig.description}</p>
   <ul class="recipes">
     {allSweets.filter((sweet) => sweet.url).map((sweet) => (
-      <RecipeCard href={sweet.url!} vegetarian={sweet.frontmatter.vegetarian}>
+      <RecipeCard href={sweet.url!} vegan={sweet.frontmatter.vegan}>
         {sweet.frontmatter.title}
       </RecipeCard>
     ))}

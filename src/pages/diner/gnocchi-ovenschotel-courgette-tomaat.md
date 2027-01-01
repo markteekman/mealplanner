@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Gnocchi Eenpansschotel met Courgette en Tomaat
-vegetarian: true
 ---
 R﻿ecept voor 4 personen
 

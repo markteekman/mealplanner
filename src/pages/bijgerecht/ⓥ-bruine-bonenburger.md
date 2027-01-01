@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Bruine Bonenburger
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 6 burgers
 

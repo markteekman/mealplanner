@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Bananen Cupcakes
-vegetarian: true
+vegan: true
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Avocado Champignons Balsamico
-vegetarian: true
+vegan: true
 ---
 gebakken champignons met balsamico en geprakte avocado op een broodje

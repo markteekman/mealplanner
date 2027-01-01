@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Muffins Kwark Haver
-vegetarian: true
 ---
 *Recept voor 12 muffins.*
 

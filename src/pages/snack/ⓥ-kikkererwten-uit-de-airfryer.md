@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Kikkererwten uit de airfryer
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 4 personen
 

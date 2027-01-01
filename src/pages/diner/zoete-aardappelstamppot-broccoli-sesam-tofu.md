@@ -1,7 +1,6 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Zoete Aardappelstamppot Broccoli Sesam Tofu
-vegetarian: true
 ---
 
 

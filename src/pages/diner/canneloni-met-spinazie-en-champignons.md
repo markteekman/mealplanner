@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Recipe.astro
 title: Cannelloni met Spinazie en Champignons
-vegetarian: true
+vegan: true
 ---
 R﻿ecept voor 2 personen
 
