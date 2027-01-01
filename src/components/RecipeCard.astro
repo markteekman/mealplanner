@@ -21,7 +21,7 @@ const { href, title } = Astro.props;
 		list-style: none;
 		display: flex;
 		padding: 0.25rem;
-		background-color: white;
+		background-color: var(--surface);
 		background-image: var(--accent-gradient);
 		background-size: 400%;
 		border-radius: 0.5rem;
@@ -37,9 +37,8 @@ const { href, title } = Astro.props;
 		line-height: 1.4;
 		padding: 0.5rem 0.7rem;
 		border-radius: 0.35rem;
-		color: #111;
-		background-color: white;
-		opacity: 0.8;
+		color: var(--font-color);
+		background-color: var(--surface);
 	}
 
 	.recipe-card h2 {

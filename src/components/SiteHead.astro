@@ -18,26 +18,27 @@ const { title } = Astro.props
 </head>
 
 <style lang="scss" is:global>
-	:root {
-		--accent: 124, 58, 237;
-		--accent-gradient: linear-gradient(45deg, rgb(var(--accent)), #da62c4 30%, white 60%);
-		--accent-gradient-dark: linear-gradient(45deg, rgb(var(--accent)), #da62c4 30%, var(--neutral-900) 60%);
-    --background: var(--neutral-100);
+  :root {
+    --background: #f6f6f6;
+    --surface: var(--neutral-100);
     --font-color: var(--neutral-900);
-	}
-
-  .darkmode {
-    --background: #161618;
-    --font-color: var(--neutral-100);
+    --action-color: var(--font-color);
+    --icon-hover: var(--secondary-500);
+    --accent: 124, 58, 237;
+    --accent-gradient: linear-gradient(45deg, rgb(var(--accent)), #da62c4 30%, var(--surface) 60%);
   }
 
-  body {
-    background-color: var(--background-color);
+  :root.darkmode {
+    --background: #161618;
+    --surface: var(--neutral-900);
+    --font-color: var(--neutral-100);
+    --icon-hover: var(--secondary-300);
+    --accent: 196, 181, 253;
   }
 
 	html {
 		font-family: system-ui, sans-serif;
-		background-color: #F6F6F6;
+		background-color: var(--background);
     box-sizing: border-box;
     scroll-behavior: smooth;
 
@@ -45,8 +46,8 @@ const { title } = Astro.props
       scroll-behavior: auto;
 
       body * {
-        animation-duration: 0s !important;
-        animation-delay: 0s !important;
+        animation: none !important;
+        transition: none !important;
       }
     }
 	}
@@ -73,6 +74,7 @@ const { title } = Astro.props
 
     main {
       flex: 1 0 auto;
+      overflow-wrap: anywhere;
     }
 
     footer {

@@ -26,7 +26,7 @@ const { href, title, body } = Astro.props;
 		list-style: none;
 		display: flex;
 		padding: 0.15rem;
-		background-color: var(--background);
+		background-color: var(--surface);
 		background-image: var(--accent-gradient);
 		background-size: 400%;
 		border-radius: 0.5rem;
@@ -42,9 +42,8 @@ const { href, title, body } = Astro.props;
 		line-height: 1.4;
 		padding: 1rem 1.3rem;
 		border-radius: 0.35rem;
-		color: #111;
-		background-color: white;
-		opacity: 0.8;
+		color: var(--font-color);
+		background-color: var(--surface);
 	}
 
 	.link-card h2 {
@@ -56,7 +55,6 @@ const { href, title, body } = Astro.props;
 	.link-card p {
 		margin-top: 0.5rem;
 		margin-bottom: 0;
-		color: var(--neutral-900);
     @include size-18;
 	}
 

@@ -39,7 +39,7 @@ const { frontmatter } = Astro.props
 	<SiteHead title={frontmatter.title} />
 	<body class="recipe">
     <Header />
-    <main class="space-content">
+    <main id="main-content" class="space-content">
       <a id="back-to-overview" href={getCurrentPath()}>
         	&larr; Terug naar overzicht
       </a>
@@ -51,6 +51,10 @@ const { frontmatter } = Astro.props
 </html>
 
 <style is:global>
+  .recipe h1 {
+    hyphens: auto;
+  }
+
   .recipe img {
     border-radius: 10px;
   }

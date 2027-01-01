@@ -3,6 +3,9 @@
   "type": "module",
   "version": "0.0.1",
   "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -11,14 +14,23 @@
     "astro": "astro"
   },
   "devDependencies": {
-    "astro": "^5.12.3",
-    "sass": "^1.89.2"
+    "astro": "^7.5.8",
+    "sass": "^2.3.0"
+  },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    },
+    "vite@8.4.x": {
+      "sass": "$sass"
+    }
   },
   "dependencies": {
-    "@astrojs/svelte": "^7.1.0",
-    "@iconify-json/ion": "^1.2.4",
-    "accessible-astro-components": "^4.1.2",
-    "astro-icon": "^1.1.5",
-    "svelte": "^5.37.0"
+    "@astrojs/svelte": "^9.1.7",
+    "@iconify-json/ion": "^1.2.8",
+    "accessible-astro-components": "^5.9.2",
+    "astro-icon": "^1.2.0",
+    "svelte": "^5.64.0"
   }
 }

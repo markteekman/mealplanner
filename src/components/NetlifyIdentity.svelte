@@ -1,15 +1,20 @@
 <script>
-  import { onMount} from 'svelte'
+  import { onMount } from 'svelte'
 
   onMount(() => {
+    const openAdmin = () => window.location.assign('/admin/')
+    const listen = () => window.netlifyIdentity?.on('login', openAdmin)
+
+    // The deferred widget may finish loading after this component mounts.
     if (window.netlifyIdentity) {
-      window.netlifyIdentity.on('init', (user) => {
-        if (!user) {
-          window.netlifyIdentity.on('login', () => {
-            document.location.href = '/admin/'
-          })
-        }
-      })
+      listen()
+    } else {
+      window.addEventListener('load', listen, { once: true })
+    }
+
+    return () => {
+      window.removeEventListener('load', listen)
+      window.netlifyIdentity?.off('login', openAdmin)
     }
   })
 </script>

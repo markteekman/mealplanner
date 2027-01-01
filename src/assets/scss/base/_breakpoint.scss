@@ -3,6 +3,7 @@
 // | -------------------------------------------------------------
 
 @use 'sass:map';
+@use 'sass:meta';
 
 $breakpoints: (
   'default': 0,
@@ -16,7 +17,7 @@ $breakpoints: (
     @media (min-width: map.get($breakpoints, $breakpoint)) {
       @content;
     }
-  } @else if (type_of($breakpoint) == number) {
+  } @else if (meta.type-of($breakpoint) == number) {
     @media (min-width: $breakpoint + 'px') {
       @content;
     }

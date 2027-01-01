@@ -15,7 +15,8 @@
   h1 .magic-text {
     text-align: center;
     text-transform: uppercase;
-    @include size-48;
+    font-size: min(3rem, 11vw);
+    line-height: 1.2;
 
     @include breakpoint(medium) {
       @include size-72;
@@ -23,19 +24,18 @@
   }
 
   .magic-text {
+    --title-colors: #7b1fa2, #673ab7, #bd427c, #7b1fa2;
     animation: background-pan 3s linear infinite;
-    background: linear-gradient(
-      to right,
-      rgb(123, 31, 162),
-      rgb(103, 58, 183),
-      rgb(244, 143, 177),
-      rgb(123, 31, 162)
-    );
+    background: linear-gradient(to right, var(--title-colors));
     background-size: 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     white-space: nowrap;
     font-family: var(--font-family-special);
+  }
+
+  :global(.darkmode) .magic-text {
+    --title-colors: #d8b4fe, #a78bfa, #f9a8d4, #d8b4fe;
   }
 
   @keyframes background-pan {
